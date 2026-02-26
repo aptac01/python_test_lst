@@ -1,0 +1,26 @@
+syntax: glob
+env/
+*.-
+*.pyc
+*.out
+*.log
+*.*~
+.~lock*
+*.dat
+*.xls
+.DS_Store
+.idea/**
+.env/**
+.vscode/**
+env/**
+env1/**
+env2/**
+flask/**
+wiki/**
+log/**
+log1/**
+data/**
+tmp/**
+instance/**
+
+
